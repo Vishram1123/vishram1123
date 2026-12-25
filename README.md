@@ -2,7 +2,7 @@
 
 Computer Science student at Georgia Tech (Intelligence and Cybersecurity threads). I build security tooling, data and ML systems, and research software for HPC.
 
-I'm looking for software engineering and security new grad roles.
+I'm looking for software engineering and security internship and new grad roles.
 
 [LinkedIn](https://www.linkedin.com/in/vishal-s-r) · [Email](mailto:vish.subra@outlook.com)
 
